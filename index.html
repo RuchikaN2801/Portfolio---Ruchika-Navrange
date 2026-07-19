@@ -11,8 +11,9 @@ html = r"""<!DOCTYPE html>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
 html{scroll-behavior:smooth}
 body{
-background:linear-gradient(135deg,#FFF7FB 0%,#F6F8FF 40%,#EEF8FF 100%);
-color:#1f2937;overflow-x:hidden}
+    background:#eef6ff;
+    color:#1f2937;
+}
 .container{width:90%;max-width:1200px;margin:auto}
 section{padding:80px 0}
 h2{font-size:2rem;margin-bottom:30px}
@@ -94,7 +95,7 @@ footer{text-align:center;padding:25px;background:white;margin-top:50px}
 </div></div></section>
 
 <section id="about"><div class="container"><h2>About Me</h2>
-<div class="about-box"><p>I am a final-year Mechanical Engineering student at MIT Academy of Engineering with a strong interest in Data Analytics, Business Intelligence, and Product Analysis. My experience includes developing dashboard solutions, REST API applications, predictive analytics systems, and business intelligence platforms using Python, SQL, Django, and Power BI.</p></div>
+<div class="about-box"><p>I am a Btech Graduate (2026) from MIT Academy of Engineering with a strong interest in Data Analytics, Business Intelligence, and Product Analysis. My experience includes developing dashboard solutions, REST API applications, predictive analytics systems, and business intelligence platforms using Python, SQL, Django, and Power BI.</p></div>
 </div></section>
 
 <section id="skills"><div class="container"><h2>Skills</h2>
@@ -157,7 +158,3 @@ update();
 });
 </script>
 </body></html>
-"""
-path = "/mnt/data/updated_portfolio_index.html"
-Path(path).write_text(html, encoding="utf-8")
-print(path)
